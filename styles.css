@@ -1,0 +1,45 @@
+:root{
+  --bg: #f7fbff;
+  --card: #ffffff;
+  --accent: #2563eb;
+  --muted: #6b7280;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background:var(--bg); color:#111; margin:0; padding:24px}
+.container{max-width:740px;margin:0 auto;background:var(--card);padding:28px;border-radius:12px;box-shadow:0 6px 22px rgba(16,24,40,0.06)}
+h1{margin:0 0 12px;font-size:20px}
+.info p{margin:8px 0;color:var(--muted)}
+#expander{display:inline-block;padding:10px 14px;background:var(--accent);color:#fff;border:0;border-radius:8px;cursor:pointer}
+#expander[aria-expanded="true"]{background:#1e40af}
+.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px}
+.control-btn{flex:1;padding:10px 14px;background:var(--accent);color:#fff;border:0;border-radius:8px;cursor:pointer;font-weight:600}
+.control-btn:hover{filter:brightness(0.95)}
+.control-btn:active{transform:translateY(1px)}
+.hidden{display:none}
+#solution{margin-top:16px;padding:14px;border-radius:8px;background:#f8fafc;border:1px solid #e6eefc}
+#steps p{margin:10px 0}
+.math{font-size:16px}
+#steps{margin-top:8px}
+.plain-steps{background:#fff;margin:10px 0;padding:10px;border-radius:8px;border:1px solid #eef2ff}
+.plain-steps .eq{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, 'Roboto Mono', monospace;background:#f8fafc;padding:6px;border-radius:6px;margin-bottom:8px}
+.plain-steps div{margin:6px 0}
+.plain-steps .result{font-weight:600}
+#final{margin-top:12px;padding:10px;border-radius:6px;background:#eef2ff;border:1px solid #dbeafe}
+
+/* small screens */
+@media (max-width:520px){.container{padding:18px}}
+
+.plot-area{margin-top:18px}
+.svg-wrap{background:#fff;border:1px solid #e6eefc;border-radius:8px;padding:8px;min-height:320px}
+.legend{color:var(--muted);margin-top:8px}
+.dot-label{font-size:12px;fill:#111}
+.slope{margin-top:12px;padding:14px;border-radius:8px;background:#fff;border:1px solid #e6eefc;font-weight:700;font-size:20px}
+
+/* compact SVG for slope/intercept visualization */
+.slope svg{width:100%;height:160px;display:block;margin-top:10px;background:transparent}
+.slope .viz-axes{stroke:#cbd5e1;stroke-width:0.5}
+.slope .viz-line{stroke:#1e40af;stroke-width:0.9;stroke-linecap:round}
+.slope .viz-dot{fill:#ef4444;stroke:#fff;stroke-width:0.6}
+.slope .viz-dot.yint{fill:#16a34a}
+.slope .viz-label{font-size:12px;fill:#111;font-weight:600}
+

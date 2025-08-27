@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Point-Line Membership Checker</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- MathJax v3 -->
+  <script>
+    window.MathJax = {
+      tex: { inlineMath: [['\\(', '\\)'], ['$', '$']] },
+      options: { skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre'] }
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js" defer></script>
+</head>
+<body>
+  <main class="container">
+    <h1>Point-Line Membership Checker</h1>
+
+    <section class="info">
+      <p>Given line: <span id="equation">y = 2x + 5</span></p>
+      <p>Point: <span id="points">(2, 9)</span></p>
+    </section>
+
+    <div class="controls">
+      <button id="expander" class="control-btn" aria-expanded="false">Show solution</button>
+      <button id="generate" class="control-btn">Generate new problem</button>
+    </div>
+
+    <div id="solution" class="hidden" aria-hidden="true">
+      <h2>Solution</h2>
+      <div id="steps"></div>
+      <div id="final"></div>
+  <div id="slope-display" class="slope hidden" aria-live="polite"></div>
+    </div>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
